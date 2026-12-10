@@ -8,7 +8,7 @@ author_profile: true
 
 - **Just Maps: Critical and Ethical Aspects of Mapping** — Design principles with practical exercises to produce high-quality, publication-standard maps.
 - **Advanced Applications of GIS** — Using R & Census data to produce maps, graphs, & web applications for analysis of demographic trends.
-- **Web GIS Development** — Creating web-based maps using Javascript, Python & HTML.
+- **Web GIS Development** — Creating web-based maps using JavaScript, Python & HTML.
 - **GIS Project Leadership and Management** — Developing leadership and management skills for GIS projects.
 - **Introduction to Satellite Image Analysis** — Techniques and applications of Remote Sensing and satellite imagery in GIS.
 - **GIS Building Spatial Datasets** — Tidy, transform, & visualize spatial data to understand both spatial & non-spatial attribute distributions, while also measuring spatial relationships & transforming feature geometry for advanced spatial analysis.

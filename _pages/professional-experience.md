@@ -15,7 +15,7 @@ Below are selected projects from my professional experience that demonstrate my 
 
 <img class="project-image" style="max-width:420px; width:100%; height:auto; display:block; margin:1rem 0;" src="https://i.ytimg.com/vi/pJQOW7acDvM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLARYSOJTvmQnpFKu9Ds8_RPrwJqCQ" alt="Peoria Fire-Medical Optimization" />
  
-As the project’s geospatial lead, I analyzed CAD incident records, station staffing, response times, and network travel-time isochrones to improve EMS response times and evaluate station and deployment scenarios. Using GIS networking analysis, [H3 hexagons](https://h3geo.org/docs/), ArcGIS services, statistical classification, and interactive mapping, I helped create a decision-support platform for improving emergency-response. [More details]({{ '/portfolio/professional_experience_examples/city-of-peoria-fire-medical-dept-optimization-project/' | relative_url }})
+As the project’s geospatial lead, I analyzed CAD incident records, station staffing, response times, and network travel-time isochrones to improve EMS response times and evaluate station and deployment scenarios. Using GIS network analysis, [H3 hexagons](https://h3geo.org/docs/), ArcGIS services, statistical classification, and interactive mapping, I helped create a decision-support platform for improving emergency response. [More details]({{ '/portfolio/professional_experience_examples/city-of-peoria-fire-medical-dept-optimization-project/' | relative_url }})
 
 ## IMPACT (Incident Management, Prioritization, Alerting and Coordination Tool)
 ### Purpose: Help emergency managers identify natural hazards, understand their impacts, and prioritize response.
@@ -24,7 +24,7 @@ As the project’s geospatial lead, I analyzed CAD incident records, station sta
 
 I helped develop IMPACT’s geospatial data infrastructure to provide real-time alerts on natural disasters for mitigation, response and recovery by local EMS. I built Python ETL workflows that integrate live and forecast hazard data, with indicators of where vulnerable populations & critical infrastructure are located using [H3-based risk analytics](https://h3geo.org/docs/). I improved the method used to assign Census populations to hexagonal cells, increasing the accuracy of exposure estimates for eight at-risk population groups by more than 20 percent. [More details]({{ '/portfolio/professional_experience_examples/impact-incident-management-prioritization-alerting-and-coordination-tool/' | relative_url }})
 
-## DC Office of Communication 911 Dashboard
+## DC Office of Unified Communications 911 Dashboard
 ### Purpose: Give 911 supervisors real-time visibility into operations management.
 
 <img class="project-image" style="max-width:210px; width:100%; height:210px; display:block; margin:1rem 0;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZoqpEgJUys3wRyBlIDlGpRVTDiuBSBuyDdbRLKxcrFQ&s=10" alt="DC OUC 911 Dashboard" />
@@ -36,7 +36,7 @@ I helped build the dashboard’s data backbone by developing ETL workflows that 
 
 <img class="project-image" src="https://www.sandiego.gov/sites/default/files/styles/600px_width/public/2026-02/fema-logo.png?itok=XhkllJ0e" alt="FEMA Risk MAP" />
 
-I developed an interactive Power BI organizational chart that allowed [FEMA Risk Map](https://www.fema.gov/flood-maps/tools-resources/risk-map) users to see who reported to whom and filter personnel by division, branch, office location, and other organizational attributes. I used produced step-by-step documentation so the tool could be refreshed by non-technical FEMA managers when employees, vacancies, or reporting relationships changed. [More details]({{ '/portfolio/professional_experience_examples/fema-risk-map-organizational-and-staffing-tool/' | relative_url }})
+I developed an interactive Power BI organizational chart that allowed [FEMA Risk Map](https://www.fema.gov/flood-maps/tools-resources/risk-map) users to see who reported to whom and filter personnel by division, branch, office location, and other organizational attributes. I produced step-by-step documentation so the tool could be refreshed by non-technical FEMA managers when employees, vacancies, or reporting relationships changed. [More details]({{ '/portfolio/professional_experience_examples/fema-risk-map-organizational-and-staffing-tool/' | relative_url }})
 
 ## US Virgin Islands Address Standardization
 ### Purpose: Modernize access to authoritative mapping and street-addressing information.
@@ -65,7 +65,7 @@ As an environmental planner for the high-profile [Key Bridge Replacement Project
 
 <img class="project-image" style="max-width:210px; width:100%; height:210px; display:block; margin:1rem 0;" src="https://mocofamiliesforsafestreets.org/wp-content/uploads/2021/11/MoCoFSSsmall.png" alt="Safe Streets for All" />
 
-The Safe Streets for All (SS4A) initiative by Montgomery Parks aimed to enhance pedestrian safety and accessibility across various parks and recreation facilities in Maryland. I contributed extensively to the project by conducting detailed desktop reviews of natural and environmental resources across 23 project areas. This involved evaluating sensitive species, waterways, and historical properties to ensure compliance with environmental regulations such as [Section 106 of the National Historic Preservation Act](https://www.achp.gov/protecting-historic-properties/section-106-process/introduction-section-106) and [Section 4(f)](http://environment.fhwa.dot.gov/env_topics/4f_tutorial/overview.aspx?h=e). My work identified critical environmental considerations that guided decision-making. [More details]({{ '/portfolio/professional_experience_examples/m-ncppc-safe-streets-for-all-ss4a/' | relative_url }})
+The Safe Streets for All (SS4A) initiative by Montgomery Parks aimed to enhance pedestrian safety and accessibility across parks and recreation facilities in Maryland. I reviewed natural and cultural resources across 23 project areas to identify matters requiring further review under [Section 106 of the National Historic Preservation Act](https://www.achp.gov/protecting-historic-properties/section-106-process/introduction-section-106) and [Section 4(f)](http://environment.fhwa.dot.gov/env_topics/4f_tutorial/overview.aspx?h=e). [More details]({{ '/portfolio/professional_experience_examples/m-ncppc-safe-streets-for-all-ss4a/' | relative_url }})
 
 ## MDOT State Highway Administration (SHA)
 ### Purpose: Support MDOT SHA grant administration, environmental review, and transportation infrastructure projects.
@@ -80,7 +80,7 @@ As part of SHA's environmental review process, I oversaw [Programmatic Categoric
 
 ### I-81 at Showalter Rd Categorical Exclusion
 
-For the I-81 corridor expansion project at Showalter Rd, I played a pivotal role in developing a comprehensive Categorical Exclusion (CE) document. This involved conducting demographic analyses using Environmental Justice (EJ) screening tools to identify potential impacts on vulnerable populations. I collaborated closely with stakeholders to outline project backgrounds, impact assessments, and mitigation strategies. I facilitated public meeting materials to enhance community engagement and transparency throughout the project lifecycle, addressing equity concerns and adhering to federal guidelines. [More details]({{ '/portfolio/professional_experience_examples/i-81-at-showalter-road-categorical-exclusion/' | relative_url }})
+For the I-81 corridor expansion project at Showalter Rd, I helped develop the Categorical Exclusion (CE) document. I conducted demographic analyses using Environmental Justice (EJ) screening tools to identify potential impacts on vulnerable populations and worked with stakeholders to document the project background, impact assessments, and mitigation strategies. I prepared public meeting materials to support community engagement and transparency while addressing equity concerns and federal requirements. [More details]({{ '/portfolio/professional_experience_examples/i-81-at-showalter-road-categorical-exclusion/' | relative_url }})
 
 <!--### Glenville Rd Over Mill Brook Bridge Replacement
 
@@ -92,23 +92,23 @@ I led the preparation of a detailed Categorical Exclusion (CE) for the replaceme
 
 <img class="project-image" style="max-width:420px; width:100%; height:auto; display:block; margin:1rem 0;" src="https://images.ispreports.org/map/internet-provider-availability/thinkbig-networks-overall-availability.webp" alt="ThinkBig Networks Availability Map" />
 
-At ThinkBig Networks ISP, I was responsible for engineering a comprehensive fiber optic network across Charles, Queen Anne's, Harford, and Kent counties. This involved detailed planning, execution of fiber builds. I automated the previously manually creation of As-Built and construction mapbooks essential for accurate network deployment and maintenance. [More details]({{ '/portfolio/professional_experience_examples/engineering-fiber-optic-network-in-maryland/' | relative_url }})
+At ThinkBig Networks ISP, I engineered a fiber optic network across Charles, Queen Anne's, Harford, and Kent counties, planning and executing fiber builds. I automated the creation of as-built and construction mapbooks for network deployment and maintenance. [More details]({{ '/portfolio/professional_experience_examples/engineering-fiber-optic-network-in-maryland/' | relative_url }})
 
 ## Cost Calculation and Database Maintenance
 ### Purpose: Support project cost analysis and maintain GIS asset tracking for network deployments.
 
-I conducted cost calculations for materials, engineering, and construction phases of fiber builds, ensuring project feasibility and cost-effectiveness. Additionally, I maintained a comprehensive database for construction updates, splicing, customer information, and equipment details, critical for project tracking and management. My meticulous approach to database management supported real-time project monitoring and informed decision-making processes. [More details]({{ '/portfolio/professional_experience_examples/cost-calculation-and-database-maintenance/' | relative_url }})
+I calculated material, engineering, and construction costs for fiber builds. I maintained construction, splicing, customer, and equipment records to track project progress. [More details]({{ '/portfolio/professional_experience_examples/cost-calculation-and-database-maintenance/' | relative_url }})
 
 ## Project Management and Advanced Geoprocessing
 ### Purpose: Oversee GIS-enabled project delivery and advanced spatial analysis for fiber operations.
 
-I managed multiple projects at ThinkBig Networks, utilizing advanced geoprocessing techniques to analyze and process spatial data effectively. I developed creative solutions that met project needs while saving both time and resources. [More details]({{ '/portfolio/professional_experience_examples/project-management-and-advanced-geoprocessing/' | relative_url }})
+I managed multiple projects at ThinkBig Networks, using geoprocessing to analyze and prepare spatial data for project delivery. [More details]({{ '/portfolio/professional_experience_examples/project-management-and-advanced-geoprocessing/' | relative_url }})
 
 ## Integration of Publicly Available Housing Data
 ### Purpose: Incorporate public cadastral and spatial data to improve fiber planning accuracy.
 ![ThinkBig Networks Data Integration](https://undefined.maps.arcgis.com/sharing/rest/content/items/042c633a05df48fa8561f245fccdd750/info/thumbnail/thumbnail.png?w=400)
 
-Improving previously manual process, I automated our work to submit our fiber infrastructure into [Misutility](https://www.missutility.net). Integrating publicly available Maryland cadastral data into project planning was integral to optimizing network expansions. [More details]({{ '/portfolio/professional_experience_examples/integration-of-publicly-available-housing-data/' | relative_url }})
+I automated the submission of our fiber infrastructure to [Miss Utility](https://www.missutility.net), improving a previously manual process. I also integrated publicly available Maryland cadastral data into project planning for network expansions. [More details]({{ '/portfolio/professional_experience_examples/integration-of-publicly-available-housing-data/' | relative_url }})
 
 ## Development of Metadata Standards and Best Practices
 ### Purpose: Create GIS metadata standards to improve data quality and project consistency.

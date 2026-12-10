@@ -11,7 +11,7 @@ skills: ["Project Coordination and Stakeholder Communication", "Technical Docume
 **Organization:** Blackwater Environmental Group  
 **My role:** Environmental planner and agency coordinator
 
-I supported the [Key Bridge Replacement Project] (https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_collapse) as an environmental planner, with responsibility for coordinating correspondence among project sponsors, government agencies, and regulatory officials. My work focused on making communication more consistent and supporting the environmental review process during an expedited, highly visible infrastructure effort.
+I supported the [Key Bridge Replacement Project](https://en.wikipedia.org/wiki/Francis_Scott_Key_Bridge_collapse) as an environmental planner, with responsibility for coordinating correspondence among project sponsors, government agencies, and regulatory officials. My work focused on making communication more consistent and supporting the environmental review process during an expedited, highly visible infrastructure effort.
 
 The project required coordination across organizations with different responsibilities. Communication had to support work involving NEPA, Section 106, and Section 4(f), while keeping the project team connected with the officials and stakeholders involved in review. My contribution was to organize that correspondence and make the process clearer for the people using it.
 

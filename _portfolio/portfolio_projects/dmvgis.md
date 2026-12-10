@@ -25,5 +25,3 @@ I developed resource and events pages and created an interactive resource map us
 The map organized regional resources geographically, giving visitors another way to explore the information presented on the website. I presented the data-source map at the Baltimore Data Day conference, explaining the resource to a broader audience.
 
 The project brought together web development, geographic research, and public communication. I helped build the resource itself and supported the relationships and events through which people could discover and use it.
-
-<!-- Insert the full map code here. Last I checked it was deprecated. You need to confirm the geojsons work and run it from your NLT work repo folder on your computer. The documentation should be good enough that you can get the geojsons in R, ingest a spreadsheet with info, do a join, export the geojsons, and build a map viewer to display the public hosted geojsons with a share link on your personal github page>
